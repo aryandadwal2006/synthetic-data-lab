@@ -1,0 +1,4 @@
+torch>=2.2
+transformers>=4.45
+pandas>=2.2
+huggingface-hub>=0.25
